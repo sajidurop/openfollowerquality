@@ -1,0 +1,17 @@
+{
+  "name": "openfollowerquality",
+  "version": "1.0.0",
+  "description": "OpenFollowerQuality: Audit follower quality: active, ghost and ratio signals. In simple words: it estimates how many followers are real and active versus dead weight. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "follower quality checker",
+    "ghost followers",
+    "fake follower audit"
+  ]
+}
